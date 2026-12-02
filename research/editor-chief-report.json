@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-11-30T22:10:49.005Z",
+  "generatedAt": "2026-12-02T06:40:24.847Z",
   "mode": "approve-and-publish",
   "summary": {
     "reviewed": 6,
-    "approved": 4,
+    "approved": 2,
     "held": 0,
-    "rejected": 2,
+    "rejected": 4,
     "threshold": 90
   },
   "reviews": [
     {
-      "id": "2026-11-30-openai-news-1",
-      "title": "Netomi unlocks the agentic web for the enterprise",
+      "id": "2026-12-02-openai-news-1",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
       "score": 96,
       "decision": "approve",
       "blockers": [],
@@ -24,11 +24,11 @@
         "editorial_caution:10"
       ],
       "sourceDomain": "openai.com",
-      "reviewedAt": "2026-11-30T22:10:49.000Z"
+      "reviewedAt": "2026-12-02T06:40:24.842Z"
     },
     {
-      "id": "2026-11-30-openai-news-2",
-      "title": "People must remain in control of the future",
+      "id": "2026-12-02-openai-news-2",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
       "score": 96,
       "decision": "approve",
       "blockers": [],
@@ -41,45 +41,51 @@
         "editorial_caution:10"
       ],
       "sourceDomain": "openai.com",
-      "reviewedAt": "2026-11-30T22:10:49.001Z"
+      "reviewedAt": "2026-12-02T06:40:24.843Z"
     },
     {
-      "id": "2026-11-30-google-ai-blog-1",
-      "title": "How agents are reshaping software engineering",
-      "score": 94,
-      "decision": "approve",
-      "blockers": [],
+      "id": "2026-12-02-deepmind-blog-1",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "score": 89,
+      "decision": "reject",
+      "blockers": [
+        "low_practical_value"
+      ],
       "reasons": [
-        "source:blog.google:trusted:23",
+        "source:deepmind.google:trusted:24",
         "ai_relevance:20",
-        "practical_value:16",
+        "practical_value:13",
+        "freshness:15:recente",
+        "clarity:7",
+        "editorial_caution:10",
+        "low_practical_signal"
+      ],
+      "sourceDomain": "deepmind.google",
+      "reviewedAt": "2026-12-02T06:40:24.843Z"
+    },
+    {
+      "id": "2026-12-02-deepmind-blog-2",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "score": 92,
+      "decision": "reject",
+      "blockers": [
+        "low_practical_value"
+      ],
+      "reasons": [
+        "source:deepmind.google:trusted:24",
+        "ai_relevance:20",
+        "practical_value:13",
         "freshness:15:recente",
         "clarity:10",
-        "editorial_caution:10"
+        "editorial_caution:10",
+        "low_practical_signal"
       ],
-      "sourceDomain": "blog.google",
-      "reviewedAt": "2026-11-30T22:10:49.002Z"
+      "sourceDomain": "deepmind.google",
+      "reviewedAt": "2026-12-02T06:40:24.844Z"
     },
     {
-      "id": "2026-11-30-google-ai-blog-2",
-      "title": "We're rolling out a new model training control for Search Services History.",
-      "score": 94,
-      "decision": "approve",
-      "blockers": [],
-      "reasons": [
-        "source:blog.google:trusted:23",
-        "ai_relevance:20",
-        "practical_value:16",
-        "freshness:15:recente",
-        "clarity:10",
-        "editorial_caution:10"
-      ],
-      "sourceDomain": "blog.google",
-      "reviewedAt": "2026-11-30T22:10:49.002Z"
-    },
-    {
-      "id": "2026-11-30-the-verge-ai-1",
-      "title": "The College Board says SAT test taker data was breached with help from AI",
+      "id": "2026-12-02-the-verge-ai-1",
+      "title": "Google will allow you to opt out of AI training without losing your search history",
       "score": 86,
       "decision": "reject",
       "blockers": [
@@ -95,12 +101,12 @@
         "low_practical_signal"
       ],
       "sourceDomain": "theverge.com",
-      "reviewedAt": "2026-11-30T22:10:49.004Z"
+      "reviewedAt": "2026-12-02T06:40:24.846Z"
     },
     {
-      "id": "2026-11-30-the-verge-ai-2",
-      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-      "score": 81,
+      "id": "2026-12-02-the-verge-ai-2",
+      "title": "Anthropic seemed poised to end privacy — then its research dropped",
+      "score": 86,
       "decision": "reject",
       "blockers": [
         "low_practical_value"
@@ -111,12 +117,11 @@
         "practical_value:13",
         "freshness:15:recente",
         "clarity:10",
-        "hype_flag:secret",
-        "editorial_caution:5",
+        "editorial_caution:10",
         "low_practical_signal"
       ],
       "sourceDomain": "theverge.com",
-      "reviewedAt": "2026-11-30T22:10:49.004Z"
+      "reviewedAt": "2026-12-02T06:40:24.846Z"
     }
   ]
 }
