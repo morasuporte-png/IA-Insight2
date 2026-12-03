@@ -1,18 +1,180 @@
 {
-  "generatedAt": "2026-12-02T06:40:24.755Z",
+  "generatedAt": "2026-12-03T11:05:26.117Z",
   "status": "editor-chief-reviewed",
   "summary": {
-    "newDrafts": 6,
+    "newDrafts": 5,
     "sourcesChecked": 6,
     "failures": [
       {
         "source": "Anthropic News",
         "url": "https://www.anthropic.com/news/rss.xml",
         "error": "404 Not Found"
+      },
+      {
+        "source": "arXiv AI recent",
+        "url": "https://export.arxiv.org/rss/cs.AI",
+        "error": "403 Forbidden"
       }
     ]
   },
   "items": [
+    {
+      "id": "2026-12-03-openai-news-1",
+      "status": "approved",
+      "title": "The demand for frontier intelligence",
+      "category": "Modelos",
+      "type": "Radar",
+      "readingTime": "4 min",
+      "featured": false,
+      "editorPick": true,
+      "mediaClass": "m1",
+      "excerpt": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "body": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities. O ponto para acompanhar é como isso muda decisões práticas sobre produtos, times, automação, custo ou segurança em IA. Antes de publicar, revise o contexto completo na fonte original.",
+      "sourceLabel": "OpenAI News",
+      "sourceUrl": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "sourcePublished": "Wed, 02 Dec 2026 20:00:00 GMT",
+      "collectedAt": "2026-12-03T11:04:45.562Z",
+      "reviewNotes": "Revisar precisão, relevância para público brasileiro e possível impacto prático antes de aprovar.",
+      "editorialScore": 96,
+      "editorialDecision": "approve",
+      "editorialReasons": [
+        "source:openai.com:trusted:25",
+        "ai_relevance:20",
+        "practical_value:16",
+        "freshness:15:recente",
+        "clarity:10",
+        "editorial_caution:10"
+      ],
+      "editorialBlockers": []
+    },
+    {
+      "id": "2026-12-03-openai-news-2",
+      "status": "reject",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "category": "Modelos",
+      "type": "Radar",
+      "readingTime": "4 min",
+      "featured": false,
+      "editorPick": true,
+      "mediaClass": "m2",
+      "excerpt": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT reque...",
+      "body": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT reque... O ponto para acompanhar é como isso muda decisões práticas sobre produtos, times, automação, custo ou segurança em IA. Antes de publicar, revise o contexto completo na fonte original.",
+      "sourceLabel": "OpenAI News",
+      "sourceUrl": "https://openai.com/business/customer-stories/leave-a-nest",
+      "sourcePublished": "Wed, 02 Dec 2026 20:00:00 GMT",
+      "collectedAt": "2026-12-03T11:04:45.562Z",
+      "reviewNotes": "Revisar precisão, relevância para público brasileiro e possível impacto prático antes de aprovar.",
+      "editorialScore": 93,
+      "editorialDecision": "reject",
+      "editorialReasons": [
+        "source:openai.com:trusted:25",
+        "ai_relevance:20",
+        "practical_value:13",
+        "freshness:15:recente",
+        "clarity:10",
+        "editorial_caution:10",
+        "low_practical_signal"
+      ],
+      "editorialBlockers": [
+        "low_practical_value"
+      ]
+    },
+    {
+      "id": "2026-12-03-deepmind-blog-1",
+      "status": "reject",
+      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+      "category": "Negócios",
+      "type": "Radar",
+      "readingTime": "4 min",
+      "featured": false,
+      "editorPick": true,
+      "mediaClass": "m1",
+      "excerpt": "Nova atualização publicada por Google DeepMind Blog.",
+      "body": "Nova atualização publicada por Google DeepMind Blog. O ponto para acompanhar é como isso muda decisões práticas sobre produtos, times, automação, custo ou segurança em IA. Antes de publicar, revise o contexto completo na fonte original.",
+      "sourceLabel": "Google DeepMind Blog",
+      "sourceUrl": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+      "sourcePublished": "Wed, 18 Nov 2026 21:35:43 +0000",
+      "collectedAt": "2026-12-03T11:04:46.253Z",
+      "reviewNotes": "Revisar precisão, relevância para público brasileiro e possível impacto prático antes de aprovar.",
+      "editorialScore": 86,
+      "editorialDecision": "reject",
+      "editorialReasons": [
+        "source:deepmind.google:trusted:24",
+        "ai_relevance:20",
+        "practical_value:13",
+        "freshness:12:ainda atual",
+        "clarity:7",
+        "editorial_caution:10",
+        "low_practical_signal"
+      ],
+      "editorialBlockers": [
+        "low_practical_value"
+      ]
+    },
+    {
+      "id": "2026-12-03-the-verge-ai-1",
+      "status": "reject",
+      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+      "category": "Produtividade",
+      "type": "Radar",
+      "readingTime": "4 min",
+      "featured": false,
+      "editorPick": true,
+      "mediaClass": "m1",
+      "excerpt": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US go...",
+      "body": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US go... O ponto para acompanhar é como isso muda decisões práticas sobre produtos, times, automação, custo ou segurança em IA. Antes de publicar, revise o contexto completo na fonte original.",
+      "sourceLabel": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+      "sourcePublished": "2026-12-03T05:28:30-05:00",
+      "collectedAt": "2026-12-03T11:04:46.315Z",
+      "reviewNotes": "Revisar precisão, relevância para público brasileiro e possível impacto prático antes de aprovar.",
+      "editorialScore": 86,
+      "editorialDecision": "reject",
+      "editorialReasons": [
+        "source:theverge.com:trusted:18",
+        "ai_relevance:20",
+        "practical_value:13",
+        "freshness:15:recente",
+        "clarity:10",
+        "editorial_caution:10",
+        "low_practical_signal"
+      ],
+      "editorialBlockers": [
+        "low_practical_value"
+      ]
+    },
+    {
+      "id": "2026-12-03-the-verge-ai-2",
+      "status": "reject",
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "category": "Negócios",
+      "type": "Radar",
+      "readingTime": "4 min",
+      "featured": false,
+      "editorPick": true,
+      "mediaClass": "m2",
+      "excerpt": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous...",
+      "body": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous... O ponto para acompanhar é como isso muda decisões práticas sobre produtos, times, automação, custo ou segurança em IA. Antes de publicar, revise o contexto completo na fonte original.",
+      "sourceLabel": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "sourcePublished": "2026-12-02T14:01:43-05:00",
+      "collectedAt": "2026-12-03T11:04:46.315Z",
+      "reviewNotes": "Revisar precisão, relevância para público brasileiro e possível impacto prático antes de aprovar.",
+      "editorialScore": 86,
+      "editorialDecision": "reject",
+      "editorialReasons": [
+        "source:theverge.com:trusted:18",
+        "ai_relevance:20",
+        "practical_value:13",
+        "freshness:15:recente",
+        "clarity:10",
+        "editorial_caution:10",
+        "low_practical_signal"
+      ],
+      "editorialBlockers": [
+        "low_practical_value"
+      ]
+    },
     {
       "id": "2026-12-02-openai-news-1",
       "status": "approved",
