@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-09T23:57:17.914Z",
+  "generatedAt": "2026-12-11T02:25:21.546Z",
   "mode": "approve-and-publish",
   "summary": {
-    "reviewed": 8,
-    "approved": 3,
-    "held": 1,
-    "rejected": 4,
+    "reviewed": 10,
+    "approved": 2,
+    "held": 0,
+    "rejected": 8,
     "threshold": 90
   },
   "reviews": [
     {
-      "id": "2026-12-09-openai-news-1",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "id": "2026-12-11-openai-news-1",
+      "title": "Investing in San Francisco",
       "score": 93,
       "decision": "reject",
       "blockers": [
@@ -27,11 +27,11 @@
         "low_practical_signal"
       ],
       "sourceDomain": "openai.com",
-      "reviewedAt": "2026-12-09T23:57:17.908Z"
+      "reviewedAt": "2026-12-11T02:25:21.539Z"
     },
     {
-      "id": "2026-12-09-openai-news-2",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "id": "2026-12-11-openai-news-2",
+      "title": "Honoring human rights defenders",
       "score": 93,
       "decision": "reject",
       "blockers": [
@@ -47,11 +47,11 @@
         "low_practical_signal"
       ],
       "sourceDomain": "openai.com",
-      "reviewedAt": "2026-12-09T23:57:17.908Z"
+      "reviewedAt": "2026-12-11T02:25:21.540Z"
     },
     {
-      "id": "2026-12-09-google-ai-blog-1",
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "id": "2026-12-11-google-ai-blog-1",
+      "title": "New updates to SynthID Detector",
       "score": 94,
       "decision": "approve",
       "blockers": [],
@@ -64,11 +64,11 @@
         "editorial_caution:10"
       ],
       "sourceDomain": "blog.google",
-      "reviewedAt": "2026-12-09T23:57:17.909Z"
+      "reviewedAt": "2026-12-11T02:25:21.541Z"
     },
     {
-      "id": "2026-12-09-google-ai-blog-2",
-      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "id": "2026-12-11-google-ai-blog-2",
+      "title": "Playground is expanding to more countries and languages around the world.",
       "score": 94,
       "decision": "approve",
       "blockers": [],
@@ -81,11 +81,51 @@
         "editorial_caution:10"
       ],
       "sourceDomain": "blog.google",
-      "reviewedAt": "2026-12-09T23:57:17.911Z"
+      "reviewedAt": "2026-12-11T02:25:21.543Z"
     },
     {
-      "id": "2026-12-09-the-verge-ai-1",
-      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "id": "2026-12-11-deepmind-blog-1",
+      "title": "Accurate, robust transcription for real-world audio",
+      "score": 89,
+      "decision": "reject",
+      "blockers": [
+        "low_practical_value"
+      ],
+      "reasons": [
+        "source:deepmind.google:trusted:24",
+        "ai_relevance:20",
+        "practical_value:13",
+        "freshness:15:recente",
+        "clarity:7",
+        "editorial_caution:10",
+        "low_practical_signal"
+      ],
+      "sourceDomain": "deepmind.google",
+      "reviewedAt": "2026-12-11T02:25:21.543Z"
+    },
+    {
+      "id": "2026-12-11-deepmind-blog-2",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "score": 92,
+      "decision": "reject",
+      "blockers": [
+        "low_practical_value"
+      ],
+      "reasons": [
+        "source:deepmind.google:trusted:24",
+        "ai_relevance:20",
+        "practical_value:13",
+        "freshness:15:recente",
+        "clarity:10",
+        "editorial_caution:10",
+        "low_practical_signal"
+      ],
+      "sourceDomain": "deepmind.google",
+      "reviewedAt": "2026-12-11T02:25:21.543Z"
+    },
+    {
+      "id": "2026-12-11-the-verge-ai-1",
+      "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
       "score": 86,
       "decision": "reject",
       "blockers": [
@@ -101,45 +141,31 @@
         "low_practical_signal"
       ],
       "sourceDomain": "theverge.com",
-      "reviewedAt": "2026-12-09T23:57:17.911Z"
+      "reviewedAt": "2026-12-11T02:25:21.544Z"
     },
     {
-      "id": "2026-12-09-the-verge-ai-2",
-      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
-      "score": 89,
-      "decision": "hold",
-      "blockers": [],
+      "id": "2026-12-11-the-verge-ai-2",
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "score": 86,
+      "decision": "reject",
+      "blockers": [
+        "low_practical_value"
+      ],
       "reasons": [
         "source:theverge.com:trusted:18",
         "ai_relevance:20",
-        "practical_value:16",
+        "practical_value:13",
         "freshness:15:recente",
         "clarity:10",
-        "editorial_caution:10"
+        "editorial_caution:10",
+        "low_practical_signal"
       ],
       "sourceDomain": "theverge.com",
-      "reviewedAt": "2026-12-09T23:57:17.912Z"
+      "reviewedAt": "2026-12-11T02:25:21.544Z"
     },
     {
-      "id": "2026-12-09-arxiv-ai-1",
-      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
-      "score": 93,
-      "decision": "approve",
-      "blockers": [],
-      "reasons": [
-        "source:arxiv.org:trusted:22",
-        "ai_relevance:20",
-        "practical_value:16",
-        "freshness:15:recente",
-        "clarity:10",
-        "editorial_caution:10"
-      ],
-      "sourceDomain": "arxiv.org",
-      "reviewedAt": "2026-12-09T23:57:17.912Z"
-    },
-    {
-      "id": "2026-12-09-arxiv-ai-2",
-      "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
+      "id": "2026-12-11-arxiv-ai-1",
+      "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
       "score": 90,
       "decision": "reject",
       "blockers": [
@@ -155,7 +181,27 @@
         "low_practical_signal"
       ],
       "sourceDomain": "arxiv.org",
-      "reviewedAt": "2026-12-09T23:57:17.913Z"
+      "reviewedAt": "2026-12-11T02:25:21.545Z"
+    },
+    {
+      "id": "2026-12-11-arxiv-ai-2",
+      "title": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
+      "score": 90,
+      "decision": "reject",
+      "blockers": [
+        "low_practical_value"
+      ],
+      "reasons": [
+        "source:arxiv.org:trusted:22",
+        "ai_relevance:20",
+        "practical_value:13",
+        "freshness:15:recente",
+        "clarity:10",
+        "editorial_caution:10",
+        "low_practical_signal"
+      ],
+      "sourceDomain": "arxiv.org",
+      "reviewedAt": "2026-12-11T02:25:21.545Z"
     }
   ]
 }
