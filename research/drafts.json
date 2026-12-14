@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T00:59:43.861Z",
+  "generatedAt": "2026-12-14T00:40:32.870Z",
   "status": "editor-chief-reviewed",
   "summary": {
     "newDrafts": 4,
@@ -9,10 +9,143 @@
         "source": "Anthropic News",
         "url": "https://www.anthropic.com/news/rss.xml",
         "error": "404 Not Found"
+      },
+      {
+        "source": "arXiv AI recent",
+        "url": "https://export.arxiv.org/rss/cs.AI",
+        "error": "403 Forbidden"
       }
     ]
   },
   "items": [
+    {
+      "id": "2026-12-14-openai-news-1",
+      "status": "reject",
+      "title": "How much water and electricity does AI use?",
+      "category": "Modelos",
+      "type": "Radar",
+      "readingTime": "4 min",
+      "featured": false,
+      "editorPick": true,
+      "mediaClass": "m1",
+      "excerpt": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "body": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits. O ponto para acompanhar é como isso muda decisões práticas sobre produtos, times, automação, custo ou segurança em IA. Antes de publicar, revise o contexto completo na fonte original.",
+      "sourceLabel": "OpenAI News",
+      "sourceUrl": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "sourcePublished": "Wed, 09 Dec 2026 09:00:00 GMT",
+      "collectedAt": "2026-12-14T00:40:29.671Z",
+      "reviewNotes": "Revisar precisão, relevância para público brasileiro e possível impacto prático antes de aprovar.",
+      "editorialScore": 93,
+      "editorialDecision": "reject",
+      "editorialReasons": [
+        "source:openai.com:trusted:25",
+        "ai_relevance:20",
+        "practical_value:13",
+        "freshness:15:recente",
+        "clarity:10",
+        "editorial_caution:10",
+        "low_practical_signal"
+      ],
+      "editorialBlockers": [
+        "low_practical_value"
+      ]
+    },
+    {
+      "id": "2026-12-14-openai-news-2",
+      "status": "reject",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "category": "Modelos",
+      "type": "Radar",
+      "readingTime": "4 min",
+      "featured": false,
+      "editorPick": true,
+      "mediaClass": "m2",
+      "excerpt": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s...",
+      "body": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s... O ponto para acompanhar é como isso muda decisões práticas sobre produtos, times, automação, custo ou segurança em IA. Antes de publicar, revise o contexto completo na fonte original.",
+      "sourceLabel": "OpenAI News",
+      "sourceUrl": "https://openai.com/index/millennium-expands-openai-access",
+      "sourcePublished": "Tue, 08 Dec 2026 05:00:00 GMT",
+      "collectedAt": "2026-12-14T00:40:29.671Z",
+      "reviewNotes": "Revisar precisão, relevância para público brasileiro e possível impacto prático antes de aprovar.",
+      "editorialScore": 93,
+      "editorialDecision": "reject",
+      "editorialReasons": [
+        "source:openai.com:trusted:25",
+        "ai_relevance:20",
+        "practical_value:13",
+        "freshness:15:recente",
+        "clarity:10",
+        "editorial_caution:10",
+        "low_practical_signal"
+      ],
+      "editorialBlockers": [
+        "low_practical_value"
+      ]
+    },
+    {
+      "id": "2026-12-14-the-verge-ai-1",
+      "status": "reject",
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "category": "Produtividade",
+      "type": "Radar",
+      "readingTime": "4 min",
+      "featured": false,
+      "editorPick": true,
+      "mediaClass": "m1",
+      "excerpt": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you c...",
+      "body": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you c... O ponto para acompanhar é como isso muda decisões práticas sobre produtos, times, automação, custo ou segurança em IA. Antes de publicar, revise o contexto completo na fonte original.",
+      "sourceLabel": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "sourcePublished": "2026-12-12T07:00:00-05:00",
+      "collectedAt": "2026-12-14T00:40:31.754Z",
+      "reviewNotes": "Revisar precisão, relevância para público brasileiro e possível impacto prático antes de aprovar.",
+      "editorialScore": 86,
+      "editorialDecision": "reject",
+      "editorialReasons": [
+        "source:theverge.com:trusted:18",
+        "ai_relevance:20",
+        "practical_value:13",
+        "freshness:15:recente",
+        "clarity:10",
+        "editorial_caution:10",
+        "low_practical_signal"
+      ],
+      "editorialBlockers": [
+        "low_practical_value"
+      ]
+    },
+    {
+      "id": "2026-12-14-the-verge-ai-2",
+      "status": "reject",
+      "title": "The minimalist phones are starting to figure it out",
+      "category": "Produtividade",
+      "type": "Radar",
+      "readingTime": "4 min",
+      "featured": false,
+      "editorPick": true,
+      "mediaClass": "m2",
+      "excerpt": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people al...",
+      "body": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people al... O ponto para acompanhar é como isso muda decisões práticas sobre produtos, times, automação, custo ou segurança em IA. Antes de publicar, revise o contexto completo na fonte original.",
+      "sourceLabel": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+      "sourcePublished": "2026-12-11T10:00:00-05:00",
+      "collectedAt": "2026-12-14T00:40:31.754Z",
+      "reviewNotes": "Revisar precisão, relevância para público brasileiro e possível impacto prático antes de aprovar.",
+      "editorialScore": 86,
+      "editorialDecision": "reject",
+      "editorialReasons": [
+        "source:theverge.com:trusted:18",
+        "ai_relevance:20",
+        "practical_value:13",
+        "freshness:15:recente",
+        "clarity:10",
+        "editorial_caution:10",
+        "low_practical_signal"
+      ],
+      "editorialBlockers": [
+        "low_practical_value"
+      ]
+    },
     {
       "id": "2026-12-13-openai-news-1",
       "status": "reject",
