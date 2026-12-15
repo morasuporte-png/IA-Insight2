@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T00:40:32.958Z",
+  "generatedAt": "2026-12-15T06:21:54.226Z",
   "mode": "approve-and-publish",
   "summary": {
     "reviewed": 4,
@@ -10,8 +10,8 @@
   },
   "reviews": [
     {
-      "id": "2026-12-14-openai-news-1",
-      "title": "How much water and electricity does AI use?",
+      "id": "2026-12-15-openai-news-1",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "score": 93,
       "decision": "reject",
       "blockers": [
@@ -27,11 +27,11 @@
         "low_practical_signal"
       ],
       "sourceDomain": "openai.com",
-      "reviewedAt": "2026-12-14T00:40:32.953Z"
+      "reviewedAt": "2026-12-15T06:21:54.221Z"
     },
     {
-      "id": "2026-12-14-openai-news-2",
-      "title": "Millennium expands access to OpenAI models and expertise",
+      "id": "2026-12-15-openai-news-2",
+      "title": "Meet Skydive",
       "score": 93,
       "decision": "reject",
       "blockers": [
@@ -47,11 +47,11 @@
         "low_practical_signal"
       ],
       "sourceDomain": "openai.com",
-      "reviewedAt": "2026-12-14T00:40:32.954Z"
+      "reviewedAt": "2026-12-15T06:21:54.222Z"
     },
     {
-      "id": "2026-12-14-the-verge-ai-1",
-      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "id": "2026-12-15-the-verge-ai-1",
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
       "score": 86,
       "decision": "reject",
       "blockers": [
@@ -67,11 +67,11 @@
         "low_practical_signal"
       ],
       "sourceDomain": "theverge.com",
-      "reviewedAt": "2026-12-14T00:40:32.955Z"
+      "reviewedAt": "2026-12-15T06:21:54.223Z"
     },
     {
-      "id": "2026-12-14-the-verge-ai-2",
-      "title": "The minimalist phones are starting to figure it out",
+      "id": "2026-12-15-the-verge-ai-2",
+      "title": "Apple’s iOS 27.3 update expands Siri AI",
       "score": 86,
       "decision": "reject",
       "blockers": [
@@ -87,7 +87,7 @@
         "low_practical_signal"
       ],
       "sourceDomain": "theverge.com",
-      "reviewedAt": "2026-12-14T00:40:32.957Z"
+      "reviewedAt": "2026-12-15T06:21:54.225Z"
     }
   ]
 }
