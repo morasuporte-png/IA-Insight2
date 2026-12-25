@@ -2,7 +2,7 @@
   "site": {
     "name": "AI Insights",
     "domain": "ia-insight2.vercel.app",
-    "updatedLabel": "Atualizado em 23 de dez de 2026",
+    "updatedLabel": "Atualizado em 25 de dez de 2026",
     "heroEyebrow": "RADAR REAL DE IA",
     "heroTitle": "Entenda a IA.",
     "heroAccent": "Decida com vantagem.",
@@ -20,6 +20,32 @@
     "Produtividade"
   ],
   "articles": [
+    {
+      "title": "Radar Modelos: Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "category": "Modelos",
+      "type": "Radar",
+      "readingTime": "4 min",
+      "featured": true,
+      "editorPick": false,
+      "mediaClass": "m2",
+      "excerpt": "A OpenAI News publicou uma atualização relevante sobre modelos. O tema merece atenção por seu possível impacto em estratégia, produto, operação ou adoção de inteligência artificial.",
+      "body": "A OpenAI News publicou \"Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak\". O gestor editorial classificou o material como Modelos por combinar fonte confiável, relevância para IA e sinal prático suficiente para acompanhamento. A apuração automática preserva a fonte original, evita copiar trechos extensos e transforma o sinal em uma leitura própria para quem acompanha tecnologia, produto e negócios no Brasil.\n\nO primeiro ponto de atenção é o efeito prático. Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybre... Em vez de tratar a novidade como anúncio isolado, a leitura editorial do AI Insights observa onde ela pode mudar decisões de produto, automação, custo, segurança, governança ou produtividade. Esse recorte é importante para separar uma atualização realmente aplicável de uma peça promocional sem consequência operacional.\n\nPara empresas, a pergunta central é simples: isso reduz trabalho manual, melhora qualidade, cria risco novo ou muda o custo de adoção? Quando a resposta é positiva em mais de uma dessas frentes, o tema merece entrar no radar. Times de tecnologia devem avaliar integrações, permissões, dependência de fornecedor, rastreabilidade e impacto no fluxo de trabalho antes de transformar a novidade em processo permanente.\n\nPara criadores, consultores e pequenos negócios, a recomendação é acompanhar sinais de maturidade. Uma ferramenta ou modelo só vira vantagem quando resolve uma tarefa repetível, cabe no orçamento e pode ser explicado para clientes, equipes ou parceiros. A pressa em adotar tudo costuma gerar ruído; a vantagem vem de escolher poucos casos de uso e medir resultado com disciplina.\n\nTambém há um cuidado editorial importante: conteúdo sobre IA não deve prometer ganhos garantidos, substituir análise humana ou induzir decisões financeiras, médicas, jurídicas ou de segurança sem contexto. Por isso, esta publicação trata a fonte como ponto de partida e adiciona análise, limitações e perguntas de decisão. A evolução do tema deve ser acompanhada nas próximas semanas, especialmente se outras fontes confiáveis confirmarem adoção, impacto ou mudança de estratégia.",
+      "sourceLabel": "OpenAI News",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-2-cyber"
+    },
+    {
+      "title": "Radar de agentes: Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "category": "Agentes",
+      "type": "Radar",
+      "readingTime": "4 min",
+      "featured": true,
+      "editorPick": false,
+      "mediaClass": "m1",
+      "excerpt": "A Google AI Blog publicou uma atualização relevante sobre agentes. O tema merece atenção por seu possível impacto em estratégia, produto, operação ou adoção de inteligência artificial.",
+      "body": "A Google AI Blog publicou \"Google’s 2026 year in review: Research breakthroughs for the agentic era\". O gestor editorial classificou o material como Agentes por combinar fonte confiável, relevância para IA e sinal prático suficiente para acompanhamento. A apuração automática preserva a fonte original, evita copiar trechos extensos e transforma o sinal em uma leitura própria para quem acompanha tecnologia, produto e negócios no Brasil.\n\nO primeiro ponto de atenção é o efeito prático. <img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp\">Look back on a year of pro... Em vez de tratar a novidade como anúncio isolado, a leitura editorial do AI Insights observa onde ela pode mudar decisões de produto, automação, custo, segurança, governança ou produtividade. Esse recorte é importante para separar uma atualização realmente aplicável de uma peça promocional sem consequência operacional.\n\nPara empresas, a pergunta central é simples: isso reduz trabalho manual, melhora qualidade, cria risco novo ou muda o custo de adoção? Quando a resposta é positiva em mais de uma dessas frentes, o tema merece entrar no radar. Times de tecnologia devem avaliar integrações, permissões, dependência de fornecedor, rastreabilidade e impacto no fluxo de trabalho antes de transformar a novidade em processo permanente.\n\nPara criadores, consultores e pequenos negócios, a recomendação é acompanhar sinais de maturidade. Uma ferramenta ou modelo só vira vantagem quando resolve uma tarefa repetível, cabe no orçamento e pode ser explicado para clientes, equipes ou parceiros. A pressa em adotar tudo costuma gerar ruído; a vantagem vem de escolher poucos casos de uso e medir resultado com disciplina.\n\nTambém há um cuidado editorial importante: conteúdo sobre IA não deve prometer ganhos garantidos, substituir análise humana ou induzir decisões financeiras, médicas, jurídicas ou de segurança sem contexto. Por isso, esta publicação trata a fonte como ponto de partida e adiciona análise, limitações e perguntas de decisão. A evolução do tema deve ser acompanhada nas próximas semanas, especialmente se outras fontes confiáveis confirmarem adoção, impacto ou mudança de estratégia.",
+      "sourceLabel": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+    },
     {
       "title": "Radar Modelos: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "category": "Modelos",
@@ -71,32 +97,6 @@
       "body": "A Google DeepMind Blog publicou \"Bringing real-time security oversight to AI agents\". O gestor editorial classificou o material como Agentes por combinar fonte confiável, relevância para IA e sinal prático suficiente para acompanhamento. A apuração automática preserva a fonte original, evita copiar trechos extensos e transforma o sinal em uma leitura própria para quem acompanha tecnologia, produto e negócios no Brasil.\n\nO primeiro ponto de atenção é o efeito prático. An early assessment of Google DeepMind’s built-in security oversight agent. Em vez de tratar a novidade como anúncio isolado, a leitura editorial do AI Insights observa onde ela pode mudar decisões de produto, automação, custo, segurança, governança ou produtividade. Esse recorte é importante para separar uma atualização realmente aplicável de uma peça promocional sem consequência operacional.\n\nPara empresas, a pergunta central é simples: isso reduz trabalho manual, melhora qualidade, cria risco novo ou muda o custo de adoção? Quando a resposta é positiva em mais de uma dessas frentes, o tema merece entrar no radar. Times de tecnologia devem avaliar integrações, permissões, dependência de fornecedor, rastreabilidade e impacto no fluxo de trabalho antes de transformar a novidade em processo permanente.\n\nPara criadores, consultores e pequenos negócios, a recomendação é acompanhar sinais de maturidade. Uma ferramenta ou modelo só vira vantagem quando resolve uma tarefa repetível, cabe no orçamento e pode ser explicado para clientes, equipes ou parceiros. A pressa em adotar tudo costuma gerar ruído; a vantagem vem de escolher poucos casos de uso e medir resultado com disciplina.\n\nTambém há um cuidado editorial importante: conteúdo sobre IA não deve prometer ganhos garantidos, substituir análise humana ou induzir decisões financeiras, médicas, jurídicas ou de segurança sem contexto. Por isso, esta publicação trata a fonte como ponto de partida e adiciona análise, limitações e perguntas de decisão. A evolução do tema deve ser acompanhada nas próximas semanas, especialmente se outras fontes confiáveis confirmarem adoção, impacto ou mudança de estratégia.",
       "sourceLabel": "Google DeepMind Blog",
       "sourceUrl": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
-    },
-    {
-      "title": "Radar Modelos: Introducing GPT-Live-1.2 with full-duplex video",
-      "category": "Modelos",
-      "type": "Radar",
-      "readingTime": "4 min",
-      "featured": true,
-      "editorPick": false,
-      "mediaClass": "m1",
-      "excerpt": "A OpenAI News publicou uma atualização relevante sobre modelos. O tema merece atenção por seu possível impacto em estratégia, produto, operação ou adoção de inteligência artificial.",
-      "body": "A OpenAI News publicou \"Introducing GPT-Live-1.2 with full-duplex video\". O gestor editorial classificou o material como Modelos por combinar fonte confiável, relevância para IA e sinal prático suficiente para acompanhamento. A apuração automática preserva a fonte original, evita copiar trechos extensos e transforma o sinal em uma leitura própria para quem acompanha tecnologia, produto e negócios no Brasil.\n\nO primeiro ponto de atenção é o efeito prático. GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time. Em vez de tratar a novidade como anúncio isolado, a leitura editorial do AI Insights observa onde ela pode mudar decisões de produto, automação, custo, segurança, governança ou produtividade. Esse recorte é importante para separar uma atualização realmente aplicável de uma peça promocional sem consequência operacional.\n\nPara empresas, a pergunta central é simples: isso reduz trabalho manual, melhora qualidade, cria risco novo ou muda o custo de adoção? Quando a resposta é positiva em mais de uma dessas frentes, o tema merece entrar no radar. Times de tecnologia devem avaliar integrações, permissões, dependência de fornecedor, rastreabilidade e impacto no fluxo de trabalho antes de transformar a novidade em processo permanente.\n\nPara criadores, consultores e pequenos negócios, a recomendação é acompanhar sinais de maturidade. Uma ferramenta ou modelo só vira vantagem quando resolve uma tarefa repetível, cabe no orçamento e pode ser explicado para clientes, equipes ou parceiros. A pressa em adotar tudo costuma gerar ruído; a vantagem vem de escolher poucos casos de uso e medir resultado com disciplina.\n\nTambém há um cuidado editorial importante: conteúdo sobre IA não deve prometer ganhos garantidos, substituir análise humana ou induzir decisões financeiras, médicas, jurídicas ou de segurança sem contexto. Por isso, esta publicação trata a fonte como ponto de partida e adiciona análise, limitações e perguntas de decisão. A evolução do tema deve ser acompanhada nas próximas semanas, especialmente se outras fontes confiáveis confirmarem adoção, impacto ou mudança de estratégia.",
-      "sourceLabel": "OpenAI News",
-      "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2"
-    },
-    {
-      "title": "Radar Agentes: How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "category": "Agentes",
-      "type": "Radar",
-      "readingTime": "4 min",
-      "featured": true,
-      "editorPick": false,
-      "mediaClass": "m2",
-      "excerpt": "A OpenAI News publicou uma atualização relevante sobre agentes. O tema merece atenção por seu possível impacto em estratégia, produto, operação ou adoção de inteligência artificial.",
-      "body": "A OpenAI News publicou \"How a small wealth firm puts ChatGPT, Codex, and dots to work\". O gestor editorial classificou o material como Agentes por combinar fonte confiável, relevância para IA e sinal prático suficiente para acompanhamento. A apuração automática preserva a fonte original, evita copiar trechos extensos e transforma o sinal em uma leitura própria para quem acompanha tecnologia, produto e negócios no Brasil.\n\nO primeiro ponto de atenção é o efeito prático. Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems. Em vez de tratar a novidade como anúncio isolado, a leitura editorial do AI Insights observa onde ela pode mudar decisões de produto, automação, custo, segurança, governança ou produtividade. Esse recorte é importante para separar uma atualização realmente aplicável de uma peça promocional sem consequência operacional.\n\nPara empresas, a pergunta central é simples: isso reduz trabalho manual, melhora qualidade, cria risco novo ou muda o custo de adoção? Quando a resposta é positiva em mais de uma dessas frentes, o tema merece entrar no radar. Times de tecnologia devem avaliar integrações, permissões, dependência de fornecedor, rastreabilidade e impacto no fluxo de trabalho antes de transformar a novidade em processo permanente.\n\nPara criadores, consultores e pequenos negócios, a recomendação é acompanhar sinais de maturidade. Uma ferramenta ou modelo só vira vantagem quando resolve uma tarefa repetível, cabe no orçamento e pode ser explicado para clientes, equipes ou parceiros. A pressa em adotar tudo costuma gerar ruído; a vantagem vem de escolher poucos casos de uso e medir resultado com disciplina.\n\nTambém há um cuidado editorial importante: conteúdo sobre IA não deve prometer ganhos garantidos, substituir análise humana ou induzir decisões financeiras, médicas, jurídicas ou de segurança sem contexto. Por isso, esta publicação trata a fonte como ponto de partida e adiciona análise, limitações e perguntas de decisão. A evolução do tema deve ser acompanhada nas próximas semanas, especialmente se outras fontes confiáveis confirmarem adoção, impacto ou mudança de estratégia.",
-      "sourceLabel": "OpenAI News",
-      "sourceUrl": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
     }
   ],
   "tools": [
